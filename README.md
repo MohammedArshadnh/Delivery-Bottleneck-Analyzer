@@ -1,6 +1,6 @@
 # Software Project Delivery & Bottleneck Analyzer
 
-Finds why software tasks get delayed (slow approvals, workload imbalance, deadline risk) and recommends fixes.
+Analyzes software performance, identifies bottlenecks, detects slow processes, and recommends optimizations for improved efficiency.
 
 **Stack:** MySQL, Python (Pandas, scikit-learn/XGBoost), Streamlit/Plotly
 
